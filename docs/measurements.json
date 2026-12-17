@@ -1,0 +1,317 @@
+{
+ "generated": "2026-12-17 06:54:20Z",
+ "groups": {
+  "application_java": {
+   "physical": 5325,
+   "code": 4850
+  },
+  "application_js": {
+   "physical": 1104,
+   "code": 1012
+  },
+  "tests_java": {
+   "physical": 1126,
+   "code": 1026
+  },
+  "sql": {
+   "physical": 602,
+   "code": 584
+  },
+  "css": {
+   "physical": 105,
+   "code": 94
+  }
+ },
+ "files": [
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/sec/AuthSvc.java",
+   "physical": 133,
+   "code": 121
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/sec/Ctx.java",
+   "physical": 36,
+   "code": 28
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/sec/PasswordHasher.java",
+   "physical": 81,
+   "code": 69
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/svc/AdminSvc.java",
+   "physical": 260,
+   "code": 240
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/svc/BillingSvc.java",
+   "physical": 358,
+   "code": 333
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/svc/ClaimSvc.java",
+   "physical": 467,
+   "code": 440
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/svc/CustomerSvc.java",
+   "physical": 217,
+   "code": 200
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/svc/FraudSvc.java",
+   "physical": 67,
+   "code": 61
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/svc/JobSvc.java",
+   "physical": 256,
+   "code": 238
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/svc/PolicySvc.java",
+   "physical": 590,
+   "code": 548
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/svc/RatingEngine.java",
+   "physical": 139,
+   "code": 118
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/svc/ReportSvc.java",
+   "physical": 136,
+   "code": 127
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/svc/UnderwritingSvc.java",
+   "physical": 167,
+   "code": 153
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/svc/WorkflowSvc.java",
+   "physical": 351,
+   "code": 311
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/tools/DbTool.java",
+   "physical": 105,
+   "code": 97
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/tools/DemoGuard.java",
+   "physical": 41,
+   "code": 32
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/tools/JobRunner.java",
+   "physical": 45,
+   "code": 41
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/tools/Seed.java",
+   "physical": 220,
+   "code": 209
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/util/Audit.java",
+   "physical": 24,
+   "code": 18
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/util/BizException.java",
+   "physical": 32,
+   "code": 24
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/util/Cfg.java",
+   "physical": 57,
+   "code": 48
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/util/Dates.java",
+   "physical": 60,
+   "code": 50
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/util/Db.java",
+   "physical": 301,
+   "code": 266
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/util/Json.java",
+   "physical": 97,
+   "code": 91
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/util/Log.java",
+   "physical": 51,
+   "code": 42
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/util/Money.java",
+   "physical": 51,
+   "code": 41
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/util/Params.java",
+   "physical": 158,
+   "code": 135
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/web/ApiServlet.java",
+   "physical": 96,
+   "code": 88
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/web/AppConfig.java",
+   "physical": 52,
+   "code": 42
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/web/AppServer.java",
+   "physical": 67,
+   "code": 58
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/web/DownloadServlet.java",
+   "physical": 69,
+   "code": 65
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/web/Handler.java",
+   "physical": 9,
+   "code": 6
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/web/Routes.java",
+   "physical": 483,
+   "code": 465
+  },
+  {
+   "group": "application_java",
+   "file": "src/main/java/com/pmui/web/UploadServlet.java",
+   "physical": 49,
+   "code": 45
+  },
+  {
+   "group": "application_js",
+   "file": "webapp/js/app.js",
+   "physical": 122,
+   "code": 109
+  },
+  {
+   "group": "application_js",
+   "file": "webapp/js/core.js",
+   "physical": 98,
+   "code": 89
+  },
+  {
+   "group": "application_js",
+   "file": "webapp/js/screens-billing.js",
+   "physical": 62,
+   "code": 58
+  },
+  {
+   "group": "application_js",
+   "file": "webapp/js/screens-claims.js",
+   "physical": 157,
+   "code": 143
+  },
+  {
+   "group": "application_js",
+   "file": "webapp/js/screens-ops.js",
+   "physical": 139,
+   "code": 128
+  },
+  {
+   "group": "application_js",
+   "file": "webapp/js/screens-policy.js",
+   "physical": 337,
+   "code": 311
+  },
+  {
+   "group": "application_js",
+   "file": "webapp/js/widgets.js",
+   "physical": 189,
+   "code": 174
+  },
+  {
+   "group": "tests_java",
+   "file": "src/test/java/com/pmui/IntegrationTest.java",
+   "physical": 855,
+   "code": 788
+  },
+  {
+   "group": "tests_java",
+   "file": "src/test/java/com/pmui/RatingEngineTest.java",
+   "physical": 88,
+   "code": 76
+  },
+  {
+   "group": "tests_java",
+   "file": "src/test/java/com/pmui/TestBase.java",
+   "physical": 77,
+   "code": 66
+  },
+  {
+   "group": "tests_java",
+   "file": "src/test/java/com/pmui/UtilTest.java",
+   "physical": 106,
+   "code": 96
+  },
+  {
+   "group": "sql",
+   "file": "database/001-schema.sql",
+   "physical": 420,
+   "code": 411
+  },
+  {
+   "group": "sql",
+   "file": "database/002-reference-data.sql",
+   "physical": 182,
+   "code": 173
+  },
+  {
+   "group": "css",
+   "file": "webapp/css/app.css",
+   "physical": 105,
+   "code": 94
+  }
+ ],
+ "application_plus_tests_code": 6888,
+ "target": "8500-11500"
+}

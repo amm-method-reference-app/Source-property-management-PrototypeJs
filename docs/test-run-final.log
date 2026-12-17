@@ -1,0 +1,37 @@
+JUnit version 4.10
+................Dec 17, 2026 12:24:28 PM org.hsqldb.persist.Logger logInfoEvent
+INFO: Checkpoint start
+Dec 17, 2026 12:24:28 PM org.hsqldb.persist.Logger logInfoEvent
+INFO: checkpointClose start
+Dec 17, 2026 12:24:28 PM org.hsqldb.persist.Logger logInfoEvent
+INFO: checkpointClose end
+Dec 17, 2026 12:24:28 PM org.hsqldb.persist.Logger logInfoEvent
+INFO: Checkpoint end
+2026-12-17 12:24:28 INFO [dbtool] Applied 001-schema.sql (56 statements)
+2026-12-17 12:24:28 INFO [dbtool] Applied 002-reference-data.sql (173 statements)
+2026-12-17 12:24:29 INFO [seed] policy 24 skipped: Binding moratorium in effect: Hurricane season Gulf zone (expired demo) until 2026-08-19
+2026-12-17 12:24:29 INFO [seed] policy 66 skipped: Binding moratorium in effect: Hurricane season Gulf zone (expired demo) until 2026-08-19
+2026-12-17 12:24:29 INFO [seed] policy 129 skipped: Binding moratorium in effect: Hurricane season Gulf zone (expired demo) until 2026-08-19
+2026-12-17 12:24:30 INFO [job.PAYMENT] 200 processed, 0 failed
+2026-12-17 12:24:30 INFO [job.REINSURANCE] 143 processed, 0 failed
+2026-12-17 12:24:30 INFO [job.FRAUD] 63 processed, 0 failed
+2026-12-17 12:24:30 INFO [seed] customers=120 bound=121 referred=41 payments=88 claims=70 skipped=3
+Seed complete: bound=121 referred=41 payments=88 claims=70 skipped=3
+Demo credentials written to build\test-db\creds.txt
+.......................2026-12-17 12:24:30 INFO [job.RENEWAL] 11 processed, 0 failed
+2026-12-17 12:24:30 INFO [job.EXPIRATION] 0 processed, 0 failed
+2026-12-17 12:24:30 INFO [job.FRAUD] 65 processed, 0 failed
+2026-12-17 12:24:30 INFO [job.PAYMENT] 0 processed, 0 failed
+2026-12-17 12:24:30 INFO [job.RESERVE] 13 processed, 0 failed
+2026-12-17 12:24:30 INFO [job.REINSURANCE] 8 processed, 0 failed
+2026-12-17 12:24:30 INFO [job.REINSURANCE] 0 processed, 0 failed
+2026-12-17 12:24:30 INFO [job.RENEWAL] 0 processed, 0 failed
+2026-12-17 12:24:30 INFO [job.RENEWAL] 0 processed, 0 failed
+.....2026-12-17 12:24:31 INFO [job.EXPIRATION] 1 processed, 0 failed
+....2026-12-17 12:24:31 INFO [job.PAYMENT] 1 processed, 0 failed
+2026-12-17 12:24:31 INFO [job.PAYMENT] 0 processed, 0 failed
+........
+Time: 3.686
+
+OK (56 tests)
+

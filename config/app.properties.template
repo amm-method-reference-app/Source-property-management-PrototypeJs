@@ -1,0 +1,10 @@
+# Copy to config/app.properties (git-ignored). No credentials are stored here:
+# HSQLDB embedded uses the default local SA account with an empty password, reachable only in-process.
+http.host=127.0.0.1
+http.port=8041
+db.url=jdbc:hsqldb:file:data/pmui-demo/pmui;shutdown=true
+db.pool=6
+db.scripts=database
+web.root=webapp
+log.file=data/logs/pmui.log
+credentials.file=data/demo-credentials.txt

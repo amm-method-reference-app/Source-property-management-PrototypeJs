@@ -1,0 +1,57 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Property Insurance Claims Management (Prototype.js 1.7.1 demo)</title>
+<link rel="stylesheet" type="text/css" href="css/app.css" />
+<script type="text/javascript" src="js/prototype-1.7.1.js"></script>
+<script type="text/javascript" src="js/core.js"></script>
+<script type="text/javascript" src="js/widgets.js"></script>
+<script type="text/javascript" src="js/screens-policy.js"></script>
+<script type="text/javascript" src="js/screens-claims.js"></script>
+<script type="text/javascript" src="js/screens-billing.js"></script>
+<script type="text/javascript" src="js/screens-ops.js"></script>
+<script type="text/javascript" src="js/app.js"></script>
+</head>
+<body>
+<div id="login-view" style="display:none">
+  <div id="login-box">
+    <h1>Property Insurance Claims</h1>
+    <p class="sub">Training system &mdash; synthetic data only</p>
+    <form id="login-form" action="#" onsubmit="return false;">
+      <label for="login-user">Username</label>
+      <input type="text" id="login-user" name="username" autocomplete="off" />
+      <label for="login-pass">Password</label>
+      <input type="password" id="login-pass" name="password" autocomplete="off" />
+      <div id="login-msg" class="msg error" style="display:none"></div>
+      <button type="submit" id="login-btn" class="btn primary">Sign in</button>
+    </form>
+  </div>
+</div>
+
+<div id="app-view" style="display:none">
+  <div id="titlebar">
+    <span id="title-text">Property Insurance Claims Management</span>
+    <span id="title-right"><a href="#" id="notif-link" title="Notifications">Notifications <span id="notif-count" class="badge">0</span></a>
+      <a href="#" id="pwd-link">Change password</a> <a href="#" id="logout-link">Sign out</a></span>
+  </div>
+  <ul id="menubar"></ul>
+  <div id="workspace">
+    <div id="tabs"></div>
+    <div id="panels"></div>
+  </div>
+  <div id="statusbar">
+    <span id="st-user">User: -</span> | <span id="st-role">Role: -</span> | <span id="st-conn" class="ok">Connected</span> | <span id="st-time"></span>
+    <span id="st-busy" style="display:none">Working...</span>
+  </div>
+</div>
+<div id="toast" style="display:none"></div>
+<div id="modal-mask" style="display:none"></div>
+<div id="modal" style="display:none"></div>
+<script type="text/javascript">
+//<![CDATA[
+document.observe('dom:loaded', function() { App.start(); });
+//]]>
+</script>
+</body>
+</html>
